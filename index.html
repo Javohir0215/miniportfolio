@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qayrag'och Service | Portfolio</title>
+  <style>
+    /* CSS uslublari */
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: #1e293b;
+      --primary: #38bdf8;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 600px;
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 32px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .header {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--primary);
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .sub-info {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .details {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.02);
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .item-icon {
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .item-content h3 {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .item-content a, .item-content p {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .item-content a:hover {
+      color: var(--primary);
+    }
+
+    .actions {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #0f172a;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <span class="badge">Qayrag'och Service</span>
+      <h1 class="title">Xoldarov</h1>
+      <p class="sub-info">Tug'ilgan yili: 2011-yil</p>
+    </div>
+
+    <div class="details">
+      <div class="item">
+        <span class="item-icon">📱</span>
+        <div class="item-content">
+          <h3>Instagram</h3>
+          <a href="https://instagram.com/_xoldarov_08_" target="_blank">@_xoldarov_08_</a>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="item-icon">📞</span>
+        <div class="item-content">
+          <h3>Telefon</h3>
+          <a href="tel:+998882060747">+998 88 206 07 47</a>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="item-icon">📍</span>
+        <div class="item-content">
+          <h3>Manzil</h3>
+          <p>Asaka shahri, Qayrag'och MFY, mo'ljal: 25-bog'cha to'g'risi</p>
+        </div>
+      </div>
+    </div>
+    <div class="actions">
+      <a href="tel:+998882060747" class="btn btn-primary">Qo'ng'iroq qilish</a>
+      <a href="https://instagram.com/_xoldarov_08_" target="_blank" class="btn btn-secondary">Instagram</a>
+    </div>
+  </div>
+
+</body>
+</html>
